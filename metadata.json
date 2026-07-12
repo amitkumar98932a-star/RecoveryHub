@@ -1,0 +1,6 @@
+{
+  "name": "RecoveryHub",
+  "description": "Universal Recovery CRM and Debt Collection tracker. Easily import monthly bank sheets, manage customer follow-ups, and log visit history.",
+  "requestFramePermissrequestFramePermissionsrequestFramePermissionsions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
